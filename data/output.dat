@@ -1,0 +1,144 @@
+==================================================
+ TEXT #1 ANALYSIS
+==================================================
+Original Text: O computador executa instrucoes em alta velocidade e processa dados com precisao.
+--- 1. Huffman Tree Structure ---
+|__ {Internal : 12}
+   |__ {Internal : 4}
+      |__ {Internal : 2}
+         |__ [alta : 1]
+         |__ [computador : 1]
+      |__ {Internal : 2}
+         |__ [em : 1]
+         |__ [velocidade : 1]
+   |__ {Internal : 8}
+      |__ {Internal : 4}
+         |__ {Internal : 2}
+            |__ [executa : 1]
+            |__ [com : 1]
+         |__ {Internal : 2}
+            |__ [dados : 1]
+            |__ [processa : 1]
+      |__ {Internal : 4}
+         |__ {Internal : 2}
+            |__ [precisao. : 1]
+            |__ [e : 1]
+         |__ {Internal : 2}
+            |__ [instrucoes : 1]
+            |__ [O : 1]
+
+--- 2. Dictionary (Codes) ---
+Word                Code
+------------------------------
+O                   1111
+alta                000
+com                 1001
+computador          001
+dados               1010
+e                   1101
+em                  010
+executa             1000
+instrucoes          1110
+precisao.           1100
+processa            1011
+velocidade          011
+
+--- 3. Compressed Output (Bit String) ---
+11110011000111001000001111011011101010011100
+
+Stats: Original Size ~648 bits | Compressed Code Length: 44 bits
+
+==================================================
+ TEXT #2 ANALYSIS
+==================================================
+Original Text: A memoria armazena informacoes que sao acessadas rapidamente pela CPU.
+--- 1. Huffman Tree Structure ---
+|__ {Internal : 10}
+   |__ {Internal : 4}
+      |__ {Internal : 2}
+         |__ [que : 1]
+         |__ [sao : 1]
+      |__ {Internal : 2}
+         |__ [pela : 1]
+         |__ [CPU. : 1]
+   |__ {Internal : 6}
+      |__ {Internal : 2}
+         |__ [acessadas : 1]
+         |__ [informacoes : 1]
+      |__ {Internal : 4}
+         |__ {Internal : 2}
+            |__ [armazena : 1]
+            |__ [A : 1]
+         |__ {Internal : 2}
+            |__ [memoria : 1]
+            |__ [rapidamente : 1]
+
+--- 2. Dictionary (Codes) ---
+Word                Code
+------------------------------
+A                   1101
+CPU.                011
+acessadas           100
+armazena            1100
+informacoes         101
+memoria             1110
+pela                010
+que                 000
+rapidamente         1111
+sao                 001
+
+--- 3. Compressed Output (Bit String) ---
+1101111011001010000011001111010011
+
+Stats: Original Size ~560 bits | Compressed Code Length: 34 bits
+
+==================================================
+ TEXT #3 ANALYSIS
+==================================================
+Original Text: Os sistemas operacionais controlam os recursos e coordenam as tarefas do proces-sador.
+--- 1. Huffman Tree Structure ---
+|__ {Internal : 12}
+   |__ {Internal : 4}
+      |__ {Internal : 2}
+         |__ [proces-sador. : 1]
+         |__ [sistemas : 1]
+      |__ {Internal : 2}
+         |__ [coordenam : 1]
+         |__ [operacionais : 1]
+   |__ {Internal : 8}
+      |__ {Internal : 4}
+         |__ {Internal : 2}
+            |__ [controlam : 1]
+            |__ [os : 1]
+         |__ {Internal : 2}
+            |__ [as : 1]
+            |__ [tarefas : 1]
+      |__ {Internal : 4}
+         |__ {Internal : 2}
+            |__ [do : 1]
+            |__ [e : 1]
+         |__ {Internal : 2}
+            |__ [recursos : 1]
+            |__ [Os : 1]
+
+--- 2. Dictionary (Codes) ---
+Word                Code
+------------------------------
+Os                  1111
+as                  1010
+controlam           1000
+coordenam           010
+do                  1100
+e                   1101
+operacionais        011
+os                  1001
+proces-sador.       000
+recursos            1110
+sistemas            001
+tarefas             1011
+
+--- 3. Compressed Output (Bit String) ---
+11110010111000100111101101010101010111100000
+
+Stats: Original Size ~688 bits | Compressed Code Length: 44 bits
+
